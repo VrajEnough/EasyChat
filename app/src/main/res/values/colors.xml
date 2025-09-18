@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Primary Colors -->
+    <color name="primary_color">#1976D2</color>
+    <color name="primary_variant">#0D47A1</color>
+    <color name="primary_container">#E3F2FD</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#0D47A1</color>
+
+    <!-- Material 3 Secondary Colors -->
+    <color name="secondary_color">#03DAC6</color>
+    <color name="secondary_variant">#018786</color>
+    <color name="secondary_container">#E0F7FA</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_secondary_container">#004D40</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_color">#FF5722</color>
+    <color name="accent_light">#FF8A65</color>
+    <color name="accent_dark">#D84315</color>
+
+    <!-- Chat-Specific Colors -->
+    <color name="sent_message_background">#1976D2</color>
+    <color name="received_message_background">#F5F5F5</color>
+    <color name="chat_background">#FAFAFA</color>
+    <color name="input_background">#FFFFFF</color>
+    <color name="message_input_background">#F0F0F0</color>
+
+    <!-- Background Colors -->
+    <color name="background_color">#FFFFFF</color>
+    <color name="surface_color">#FFFFFF</color>
+    <color name="surface_variant">#E7E0EC</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- White Variations -->
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="online_color">#4CAF50</color>
+    <color name="offline_color">#9E9E9E</color>
+    <color name="typing_color">#FF9800</color>
+
+    <!-- Error & Warning -->
+    <color name="error_color">#F44336</color>
+    <color name="warning_color">#FF9800</color>
+    <color name="success_color">#4CAF50</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+
+    <!-- System Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
